@@ -67,6 +67,8 @@
   };
 
   programs.firefox.enable = true;
+
+  programs.localsend.enable = true;
   
   programs.hyprland = {
     enable = true;
@@ -85,8 +87,12 @@
 
   programs.yazi.enable = true;
 
+  programs.tmux.enable = true;
+
   hardware.bluetooth.enable = true;
   hardware.bluetooth.powerOnBoot = true;
+
+  nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
@@ -110,6 +116,7 @@
     pavucontrol
     adwaita-icon-theme
     tela-circle-icon-theme
+    (builtins.getFlake "github:JulianGrabitzky/t3code-nix").packages.x86_64-linuxx.t3code-nightly
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
