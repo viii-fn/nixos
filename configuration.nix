@@ -69,7 +69,7 @@
   programs.firefox.enable = true;
 
   programs.localsend.enable = true;
-  
+ 
   programs.hyprland = {
     enable = true;
     xwayland.enable = true;
@@ -101,7 +101,7 @@
     kitty
     git
     opencode
-    thunar
+    nautilus 
     neovim 
     fishPlugins.tide
     btop
@@ -124,6 +124,8 @@
     dotnet-sdk_10
     go
     gopls
+    codex
+    nwg-look
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
@@ -144,6 +146,17 @@
 
   services.power-profiles-daemon.enable = true;
   services.upower.enable = true;
+  services.gvfs.enable = true;
+  services.udisks2.enable = true;
+  services.tumbler.enable = true;
+
+  systemd.user.services.udiskie = {
+    wantedBy = [ "default.target" ];
+    serviceConfig = {
+      ExecStart = "${pkgs.udiskie}/bin/udiskie --no-tray --no-notify";
+      Restart = "on-failure";
+    };
+  };
 
   # Enable the OpenSSH daemon.
   services.openssh.enable = true;
