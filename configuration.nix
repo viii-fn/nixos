@@ -142,6 +142,8 @@
     unzip
     epiphany
     inputs.HyprQuickFrame.packages.${pkgs.stdenv.hostPlatform.system}.default
+    ffmpeg
+    swayimg
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
@@ -157,7 +159,7 @@
   services.greetd = {
     enable = true;
     settings.default_session.command =
-      "${pkgs.tuigreet}/bin/tuigreet --cmd start-hyprland";
+      "${pkgs.tuigreet}/bin/tuigreet --background matrix --cmd start-hyprland";
   };
 
   services.power-profiles-daemon.enable = true;
