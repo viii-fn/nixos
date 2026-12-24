@@ -130,7 +130,6 @@
     dotnet-sdk_10
     go
     gopls
-    codex
     nwg-look
     fastfetch
     gapless
