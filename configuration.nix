@@ -14,6 +14,12 @@
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
+  boot.kernelParams = [
+    "zswap.enabled=1"
+    "zswap.compressor=zstd"
+    "zswap.max_pool_percent=20"
+  ];
+
   networking.hostName = "nixos-btw"; # Define your hostname.
 
   # Configure network connections interactively with nmcli or nmtui.
@@ -126,6 +132,13 @@
     gopls
     codex
     nwg-look
+    fastfetch
+    gapless
+    peaclock
+    cowsay
+    zip
+    unzip
+    epiphany
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
