@@ -100,6 +100,9 @@
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
+
+  nix.settings.experimental-features = [ "nix-command" "flakes" ];
+
   environment.systemPackages = with pkgs; [
     vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
     wget
@@ -138,6 +141,7 @@
     zip
     unzip
     epiphany
+    inputs.HyprQuickFrame.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
@@ -202,13 +206,6 @@
   # and migrated your data accordingly.
   #
   # For more information, see `man configuration.nix` or https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion .
-
-  nix.settings.experimental-features = [ "nix-command" "flakes" ];
-
-  environment.systemPackages = [
-    inputs.HyprQuickFrame.packages.${pkgs.stdenv.hostPlatform.system}.default
-  ];
-
   system.stateVersion = "26.11"; # Did you read the comment?
 
 }
