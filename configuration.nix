@@ -142,10 +142,11 @@
     unzip
     epiphany
     inputs.HyprQuickFrame.packages.${pkgs.stdenv.hostPlatform.system}.default
-    inputs.t3code-nix.legacyPackages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.t3code-nix.packages.${pkgs.stdenv.hostPlatform.system}.default
     ffmpeg
     swayimg
     zathura
+    snapshot
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
