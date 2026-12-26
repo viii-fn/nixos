@@ -25,6 +25,9 @@
   # Configure network connections interactively with nmcli or nmtui.
   networking.networkmanager.enable = true;
 
+  hardware.bluetooth.enable = true;
+  hardware.bluetooth.powerOnBoot = true;
+
   # Set your time zone.
   time.timeZone = "Africa/Lagos";
 
@@ -95,8 +98,7 @@
 
   programs.tmux.enable = true;
 
-  hardware.bluetooth.enable = true;
-  hardware.bluetooth.powerOnBoot = true;
+  programs.zoxide.enable = true;
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
@@ -147,6 +149,7 @@
     swayimg
     zathura
     snapshot
+    eza
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
