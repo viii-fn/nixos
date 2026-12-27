@@ -135,14 +135,9 @@
     dotnet-sdk_10
     go
     gopls
-    nwg-look
     fastfetch
-    gapless
-    peaclock
-    cowsay
     zip
     unzip
-    epiphany
     inputs.HyprQuickFrame.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.t3code-nix.packages.${pkgs.stdenv.hostPlatform.system}.default
     ffmpeg
@@ -150,6 +145,7 @@
     zathura
     snapshot
     eza
+    ruffin
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
