@@ -115,11 +115,7 @@
     nautilus 
     neovim 
     fishPlugins.tide
-    btop
-    cava
     lazygit
-    grim
-    slurp
     wl-clipboard
     brightnessctl
     pavucontrol
@@ -137,10 +133,9 @@
     zip
     unzip
     inputs.HyprQuickFrame.packages.${pkgs.stdenv.hostPlatform.system}.default
-    # (inputs.t3code-nix.packages.${pkgs.stdenv.hostPlatform.system}.t3code.override {
-    #   providers = [ "opencode" "kiro" "antigravity" ];
-    # })
-    ffmpeg
+    (inputs.t3code-nix.packages.${pkgs.stdenv.hostPlatform.system}.t3code.override {
+      providers = [ "opencode" "kiro" "antigravity" ];
+    })
     swayimg
     zathura
     snapshot
