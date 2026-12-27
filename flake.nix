@@ -5,7 +5,6 @@
     HyprQuickFrame.inputs.nixpkgs.follows = "nixpkgs";
     t3code-nix.url = "github:swsammy/t3code-nix";
     delta.url = "github:zed-industries/delta-nix";
-    delta.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs = { self, nixpkgs, ... }@inputs: {
