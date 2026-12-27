@@ -137,9 +137,9 @@
     zip
     unzip
     inputs.HyprQuickFrame.packages.${pkgs.stdenv.hostPlatform.system}.default
-    (inputs.t3code-nix.packages.${pkgs.stdenv.hostPlatform.system}.t3code.override {
-      providers = [ "opencode" "kiro" "antigravity" ];
-    })
+    # (inputs.t3code-nix.packages.${pkgs.stdenv.hostPlatform.system}.t3code.override {
+    #   providers = [ "opencode" "kiro" "antigravity" ];
+    # })
     ffmpeg
     swayimg
     zathura

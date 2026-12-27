@@ -3,7 +3,7 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     HyprQuickFrame.url = "github:Ronin-CK/HyprQuickFrame";
     HyprQuickFrame.inputs.nixpkgs.follows = "nixpkgs";
-    t3code-nix.url = "github:swsammy/t3code-nix";
+    # t3code-nix.url = "github:swsammy/t3code-nix";
   };
 
   outputs = { self, nixpkgs, ... }@inputs: {
