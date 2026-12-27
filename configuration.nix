@@ -139,7 +139,8 @@
     zip
     unzip
     inputs.HyprQuickFrame.packages.${pkgs.stdenv.hostPlatform.system}.default
-    inputs.t3code-nix.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.t3code-nix.packages.${pkgs.stdenv.hostPlatform.system}.t3code-nightly
+    inputs.delta.packages.${pkgs.stdenv.hostPlatform.system}.default
     ffmpeg
     swayimg
     zathura
