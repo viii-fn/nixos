@@ -4,7 +4,6 @@
     HyprQuickFrame.url = "github:Ronin-CK/HyprQuickFrame";
     HyprQuickFrame.inputs.nixpkgs.follows = "nixpkgs";
     t3code-nix.url = "github:swsammy/t3code-nix";
-    delta.url = "github:zed-industries/delta-nix";
   };
 
   outputs = { self, nixpkgs, ... }@inputs: {
