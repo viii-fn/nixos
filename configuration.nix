@@ -84,10 +84,7 @@
     xwayland.enable = true;
   };
 
-  environment.etc."hypr/plugins/hyprmorph.so".source =
-    "${import ./hyprmorph.nix { inherit pkgs; hyprland = config.programs.hyprland.package; }}/lib/hyprmorph.so";
-
-  programs.dux-shell = {
+  programs.dms-shell = {
     enable = true;
     systemd.enable = false;
   };
