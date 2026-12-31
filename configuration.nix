@@ -79,10 +79,8 @@
 
   programs.localsend.enable = true;
  
-  programs.hyprland = {
-    enable = true;
-    xwayland.enable = true;
-  };
+  programs.niri.enable = true;
+  programs.gpu-screen-recorder.enable = true;
 
   programs.dms-shell = {
     enable = true;
@@ -106,6 +104,7 @@
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
   environment.systemPackages = with pkgs; [
+    xwayland-satellite grim slurp jq playerctl libnotify xdg-user-dirs
     vim # Do not forget to add an editor to edit configuration.nix! The Nano editor is also installed by default.
     wget
     zed-editor
@@ -132,15 +131,15 @@
     fastfetch
     zip
     unzip
-    inputs.HyprQuickFrame.packages.${pkgs.stdenv.hostPlatform.system}.default
-    (inputs.t3code-nix.packages.${pkgs.stdenv.hostPlatform.system}.t3code.override {
-      providers = [ "opencode" "kiro" "antigravity" ];
-    })
+    # (inputs.t3code-nix.packages.${pkgs.stdenv.hostPlatform.system}.t3code.override {
+    #   providers = [ "opencode" "kiro" "antigravity" ];
+    # })
     swayimg
     zathura
     snapshot
     eza
     rufin
+    gh
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
@@ -156,7 +155,7 @@
   services.greetd = {
     enable = true;
     settings.default_session.command =
-      "${pkgs.tuigreet}/bin/tuigreet --background matrix --cmd start-hyprland";
+      "${pkgs.tuigreet}/bin/tuigreet --background matrix --cmd niri-session";
   };
 
   services.power-profiles-daemon.enable = true;
