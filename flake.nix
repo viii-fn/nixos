@@ -1,7 +1,7 @@
 {
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
-    # t3code-nix.url = "github:swsammy/t3code-nix";
+    t3code-nix.url = "github:swsammy/t3code-nix";
   };
 
   outputs = { self, nixpkgs, ... }@inputs: {

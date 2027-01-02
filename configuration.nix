@@ -131,15 +131,16 @@
     fastfetch
     zip
     unzip
-    # (inputs.t3code-nix.packages.${pkgs.stdenv.hostPlatform.system}.t3code.override {
-    #   providers = [ "opencode" "kiro" "antigravity" ];
-    # })
+    (inputs.t3code-nix.packages.${pkgs.stdenv.hostPlatform.system}.t3code.override {
+      providers = [ "opencode" "kiro" "antigravity" ];
+    })
     swayimg
     zathura
     snapshot
     eza
     rufin
     gh
+    telegram-desktop
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
